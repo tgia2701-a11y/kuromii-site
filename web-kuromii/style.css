@@ -1,0 +1,99 @@
+:root {
+    --primary-color: #a29bfe; /* Màu tím nhạt Kuromii */
+    --accent-color: #6c5ce7;
+    --bg-color: #0b0b0d;      /* Đen sâu */
+    --card-bg: #16161a;
+    --text-color: #efeff1;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(11, 11, 13, 0.95);
+    border-bottom: 1px solid #2d2d30;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { 
+    font-size: 1.8rem; 
+    font-weight: 800; 
+    color: var(--primary-color);
+    letter-spacing: 1px;
+}
+
+.nav-links a { 
+    color: #adadb8; 
+    text-decoration: none; 
+    margin-left: 25px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--primary-color); }
+
+.hero {
+    text-align: center;
+    padding: 120px 10%;
+    background: radial-gradient(circle at top, #2c003e 0%, #0b0b0d 70%);
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 20px; font-weight: 900; }
+.highlight { color: var(--primary-color); text-shadow: 0 0 20px rgba(162, 155, 254, 0.4); }
+
+.btn-invite-large {
+    background: linear-gradient(135deg, var(--accent-color), #8e44ad);
+    color: white;
+    padding: 18px 40px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-invite-large:hover { transform: translateY(-3px); box-shadow: 0 15px 25px rgba(108, 92, 231, 0.4); }
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 80px 10%;
+}
+
+.feature-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #2d2d30;
+    transition: 0.4s;
+}
+
+.feature-card:hover { 
+    border-color: var(--primary-color);
+    background: #1c1c21;
+}
+
+.feature-card i { font-size: 3rem; color: var(--primary-color); margin-bottom: 20px; }
+.feature-card h3 { font-size: 1.4rem; margin-bottom: 10px; }
+.feature-card p { color: #adadb8; font-size: 0.95rem; }
+
+footer { 
+    text-align: center; 
+    padding: 50px; 
+    color: #727275;
+    font-size: 0.85rem;
+}
